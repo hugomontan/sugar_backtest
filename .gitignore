@@ -1,0 +1,24 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Cache de dados de mercado (regerado por src/data.py via yfinance)
+data/*.parquet
+
+# Artefatos gerados pelo pipeline (main.py) — não versionar
+results/*
+!results/.gitkeep
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
